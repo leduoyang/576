@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+raw_features.json
+result*.json
+.DS_Store
